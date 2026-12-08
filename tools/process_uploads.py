@@ -53,6 +53,10 @@ def main():
             print(f"  warning: cannot read {fname}: {e}")
             continue
 
+        if getattr(im, "n_frames", 1) > 1:
+            # animated (gif/webp) — leave untouched; never flatten to one frame
+            continue
+
         has_meta = bool(im.getexif())
         needs = ext in HEIC_EXTS or im.width > MAX_W or has_meta
         if not needs:

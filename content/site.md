@@ -48,10 +48,10 @@ image: /uploads/signal-m-2.jpg
 ### [riffraff](https://themanro.github.io/riffraff) — a fast tab writer for weird tunings. Eight-string, five-string bass, strictly no color.
 image: /uploads/riffraff.png
 
-### Thirty-five custom effects for a Zoom MS-70CDR — granular, glitch, lo-fi, weirdness — with a browser patch editor to load them onto the pedal and a cover editor to draw each one’s little pixel-art screen. [On GitHub](https://github.com/themanro/ZoomMultistompZDL).
+### Thirty-six custom effects for a Zoom MS-70CDR — granular, glitch, lo-fi, weirdness — with a browser editor to build patches and load them onto the pedal. [On GitHub](https://github.com/themanro/ZoomMultistompZDL).
 video: https://youtu.be/gNDif0cOdFk
-image: /uploads/zdl-effects.jpg
-image: /uploads/zdl-editor.jpg
+image: /uploads/zdl-fx-all.webp
+image: /uploads/zdl-editor.webp
 
 ### This website. Built by hand, edited in a text file, no CMS, no fuss.
 

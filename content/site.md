@@ -33,7 +33,7 @@ Design engineer in Brevard, NC. I take products from idea to launch — brands, 
 
 ## now
 
-designing risk software at [Eolas](https://eolas.co) · making fishing gear at [ikari](https://ikari.wtf) · otherwise on a trail or in a river
+designing risk software at [Eolas](https://eolas.co) · otherwise on a trail or in a river
 
 ## pile
 

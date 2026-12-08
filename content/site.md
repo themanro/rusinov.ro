@@ -69,7 +69,7 @@ image: /assets/img/5d51d0ec28fbf0478969efab_mulberry-gap-thumb_402x.png
 ### Stoned ape. Illustration for The Third Wave.
 image: /assets/img/5dd6b9eded185396c69e930b_stoned-ape.png
 
-### ikari fly containers with a line holder — designed, machined, [sold](https://ikari.wtf).
+### ikari fly containers with a line holder — designed, machined, sold.
 video: https://youtu.be/ohbYLJU6EQg
 
 ### ikari. Fishing gear, made slow.

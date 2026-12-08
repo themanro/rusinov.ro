@@ -37,6 +37,10 @@ designing risk software at [Eolas](https://eolas.co) · otherwise on a trail or 
 
 ## pile
 
+### Departing Saturn — a new single as F ∆ R L Ø W. [Apple Music](https://music.apple.com/us/album/departing-saturn-demo/6842450532?i=6842450533) · [Spotify](https://open.spotify.com/track/7FSwAM5PDih4esGMSwmbuN).
+image: /uploads/departing-saturn.jpg
+video: https://youtu.be/EVhPihUm5No
+
 ### A generative music workstation for macOS. A shared musical hub — key, mood, chord cycle — keeps a whole rack of instruments (drums, chords, arps, bass, drones, a granular sampler, and infinite-pitch/tempo illusion modules) locked in harmony as they generate evolving patterns, played through the built-in synth or out to your MIDI gear and AU plugins.
 image: /uploads/signal-m-1.jpg
 image: /uploads/signal-m-2.jpg
@@ -45,6 +49,7 @@ image: /uploads/signal-m-2.jpg
 image: /uploads/riffraff.png
 
 ### Twenty-one custom effects for a Zoom MS-70CDR — granular, glitch, lo-fi, weirdness — with a browser patch editor to load them onto the pedal and a cover editor to draw each one’s little pixel-art screen. [On GitHub](https://github.com/themanro/ZoomMultistompZDL).
+video: https://youtu.be/gNDif0cOdFk
 image: /uploads/zdl-effects.jpg
 image: /uploads/zdl-editor.jpg
 image: /uploads/zdl-cover-editor.jpg

@@ -29,7 +29,7 @@
 
 ## hero
 
-Designer, illustrator and maker in Brevard, NC. I take products from idea to launch — brands, interfaces, websites, the occasional physical object. For years I was the designer behind SightPlan (acquired by SmartRent in 2022). I draw, shoot photos and film, release music as F ∆ R L Ø W, and once designed and built the house I live in.
+Design engineer in Brevard, NC. I take products from idea to launch — brands, interfaces, websites, the occasional physical object. For years I was the designer behind SightPlan (acquired by SmartRent in 2022). I draw, shoot photos and film, release music as F ∆ R L Ø W, and once designed and built the house I live in.
 
 ## now
 
